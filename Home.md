@@ -1,7 +1,7 @@
 Welcome to the bench_manager wiki!
 
 # Bench Manager
-<img src="https://raw.githubusercontent.com/wiki/codingCoffee/bench_manager/images/fa-gamepad.svg?sanitize=true" width="250">
+<img src="https://raw.githubusercontent.com/wiki/frappe/bench_manager/images/fa-gamepad.svg?sanitize=true" width="250">
 
 Bench Manager is a graphical user interface to emulate the functionalities of Frappé Bench. Like the command line utility it helps you install apps, manage multiple sites, update apps and much more.
 
@@ -46,20 +46,20 @@ There are 5 main doctypes associated with this app.
 - The Bench setting doctype also displays all the config parameters in the common-site-config.json which is applicable to all 
   the sites in your bench instance.
 
-| Want to edit common site config? We have it covered!         |
-| :----------------------------------------------------------: |
-| [[images/bench_settings-overview.gif]] |
+| Want to edit common site config? We have it covered! |
+| :--------------------------------------------------: |
+| [[images/bench_settings-overview.gif]]               |
 
-| Create a new site? With ERPNext on it? No problem!           |
-| :----------------------------------------------------------: |
-| [[images/bench_settings-new_site.gif]] |
+| Create a new site? With ERPNext on it? No problem! |
+| :------------------------------------------------: |
+| [[images/bench_settings-new_site.gif]]             |
 
-| Sync all your sites, apps and backups. Simple as that!   |
-| :------------------------------------------------------: |
-| [[images/bench_settings-sync.gif]] |
+| Sync all your sites, apps and backups. Simple as that! |
+| :----------------------------------------------------: |
+| [[images/bench_settings-sync.gif]]                     |
 
-| Bench Update? Click! Done.                                 |
-| :--------------------------------------------------------: |
+| Bench Update? Click! Done.           |
+| :----------------------------------: |
 | [[images/bench_settings-update.gif]] |
 
 ### 2. Site
@@ -78,28 +78,28 @@ There are 5 main doctypes associated with this app.
   4. Uninstall App
       * Lets you uninstall an app from the site. 
 
-| Want to delete a site? :(                           |
-| :-------------------------------------------------: |
+| Want to delete a site? :(     |
+| :---------------------------: |
 | [[images/site-drop_site.gif]] |
 
-| Install app on site                                   |
-| :---------------------------------------------------: |
+| Install app on site             |
+| :-----------------------------: |
 | [[images/site-install_app.gif]] |
 
-| Uninstall app from site                                 |
-| :-----------------------------------------------------: |
+| Uninstall app from site           |
+| :-------------------------------: |
 | [[images/site-uninstall_app.gif]] |
 
-| Backup a site                                    |
-| :----------------------------------------------: |
+| Backup a site              |
+| :------------------------: |
 | [[images/site-backup.gif]] |
 
-| Migrate a site                                    |
-| :-----------------------------------------------: |
+| Migrate a site              |
+| :-------------------------: |
 | [[images/site-migrate.gif]] |
 
-| Reinstall a site                                    |
-| :-------------------------------------------------: |
+| Reinstall a site              |
+| :---------------------------: |
 | [[images/site-reinstall.gif]] |
 
 ### 3. Site Backup
@@ -111,7 +111,7 @@ There are 5 main doctypes associated with this app.
 
 | Want to restore a backup? on a new site or maybe on an existing one? Both scenarios covered! |
 | :------------------------------------------------------------------------------------------: |
-| [[images/site_backup-restore.gif]]                                      |
+| [[images/site_backup-restore.gif]]                                                           |
 
 ### 4. Bench Manager Command
 
@@ -121,32 +121,32 @@ There are 5 main doctypes associated with this app.
 - The status of the command can be one of 3 types (Success, Failed or Ongoing)
 - Finally the console text field displays the log of the command.
 
-| Track all your executed commands                                    |
-| :-----------------------------------------------------------------: |
+| Track all your executed commands              |
+| :-------------------------------------------: |
 | [[images/bench_manager_command-overview.gif]] |
 
 ### 5. App
 
 - This doctype shows a list of all installed apps in the current bench Instance.
 
-| App Git Init                                  |
-| :-------------------------------------------: |
+| App Git Init            |
+| :---------------------: |
 | [[images/app-init.gif]] |
 
-| App Git Fetch                                  |
-| :--------------------------------------------: |
+| App Git Fetch            |
+| :----------------------: |
 | [[images/app-fetch.gif]] |
 
-| Create Git Branch                                   |
-| :-------------------------------------------------: |
+| Create Git Branch             |
+| :---------------------------: |
 | [[images/app-new_branch.gif]] |
 
-| Switch Git Branch                                      |
-| :----------------------------------------------------: |
+| Switch Git Branch                |
+| :------------------------------: |
 | [[images/app-switch_branch.gif]] |
 
-| Delete Git Branch                                      |
-| :----------------------------------------------------: |
+| Delete Git Branch                |
+| :------------------------------: |
 | [[images/app-delete_branch.gif]] |
 
 #### License
